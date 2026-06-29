@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moonveil School | House Selection Ceremony</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Prompt:wght@300;400;500&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <div class="app-container">
+        
+        <section class="intro">
+            <h1>คุณเหมาะกับบ้านไหนใน MOONVEIL SCHOOL! ✨</h1>
+            
+            <img class="image-placeholder cover-image" src="cover.jpg" alt="MOONVEIL SCHOOL Cover Image">
+
+            <p class="story">
+                ยินดีต้อนรับสู่ "MOONVEIL SCHOOL" โรงเรียนเวทมนตร์สุดคิวต์ที่ลอยอยู่บนปุยเมฆนุ่มฟู! ☁️✨ 
+                ถึงเวลาแล้วที่หมวกคัดสรรใบจิ๋วจะเลือก "บ้านประจำตัว" ให้กับเหล่านักเรียนใหม่... 
+                คุณจะได้อยู่แก๊งนกฮูกทองคำ จิ้งจอกไฟ กระต่ายพฤกษา หรือโลมาวารีกันนะ? มาลุ้นกันเลย!
+            </p>
+
+            <button class="btn-primary" onclick="startQuiz()">
+                เริ่มต้นการผจญภัย!
+            </button>
+        </section>
+
+        <section id="quiz">
+            <div class="progress-container">
+                <div id="bar"></div>
+            </div>
+
+            <h2 id="question"></h2>
+            
+            <img class="image-placeholder" id="questionImage" src="" alt="Question Image">
+
+            <div id="answers"></div>
+        </section>
+
+        <section id="result">
+            <img class="image-placeholder cover-image" src="cover.jpg" alt="Result Image" style="margin-top:0;">
+
+            <h1 id="houseName"></h1>
+            <p id="houseDesc"></p>
+
+            <button class="btn-primary" onclick="location.reload()">
+                ทำแบบทดสอบอีกครั้ง
+            </button>
+        </section>
+
+        <div class="footer">
+            Powered by Moonveil Magic
+        </div>
+
+    </div>
+
+    <script src="questions.js"></script>
+    <script src="houses.js"></script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,200 @@
+@import url('https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #F9F8F6;
+    font-family: 'Prompt', sans-serif;
+    color: #000;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+/* Main App Container */
+.app-container {
+    width: 100%;
+    max-width: 640px;
+    min-height: 100vh;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+}
+
+/* Common Image Placeholder Style */
+.image-placeholder {
+    width: 100%;
+    aspect-ratio: 4/3;
+    background-color: #E8E6E1;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #92918F;
+    font-weight: 500;
+    margin: 24px 0;
+    font-size: 0.9rem;
+    object-fit: cover;
+}
+
+/* Landing Page (Intro) */
+.intro {
+    width: 100%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    animation: fadeIn 0.5s ease;
+}
+
+.intro .cover-image {
+    aspect-ratio: 2/3; /* Taller cover image */
+}
+
+h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 16px;
+    line-height: 1.3;
+}
+
+.story {
+    font-size: 1rem;
+    line-height: 1.8;
+    color: #333;
+    margin-bottom: 40px;
+}
+
+/* Global Buttons */
+.btn-primary {
+    background-color: #000000;
+    color: #ffffff;
+    font-family: 'Prompt', sans-serif;
+    font-size: 1.1rem;
+    font-weight: 500;
+    padding: 16px 48px;
+    border: none;
+    border-radius: 9999px;
+    cursor: pointer;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+    margin-top: auto;
+}
+
+.btn-primary:hover {
+    opacity: 0.85;
+}
+
+.btn-primary:active {
+    transform: scale(0.97);
+}
+
+/* Quiz Section */
+#quiz {
+    display: none;
+    width: 100%;
+    animation: fadeIn 0.5s ease;
+}
+
+.progress-container {
+    width: 100%;
+    height: 16px;
+    background-color: transparent;
+    border-radius: 9999px;
+    margin-bottom: 40px;
+    overflow: hidden;
+}
+
+#bar {
+    width: 0%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.36);
+    border-radius: 9999px;
+    transition: width 0.4s ease-out;
+}
+
+#question {
+    font-size: 1.8rem;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 24px;
+    line-height: 1.4;
+}
+
+/* Options Grid */
+#answers {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    width: 100%;
+    margin-top: 16px;
+}
+
+.answer {
+    width: calc(50% - 8px); /* 2 columns with 16px gap */
+    background-color: #ffffff;
+    border: 1px solid #92918F;
+    border-radius: 28px;
+    padding: 24px 16px;
+    margin-top: 16px;
+    cursor: pointer;
+    font-family: 'Prompt', sans-serif;
+    font-size: 1.05rem;
+    font-weight: 500;
+    color: #000;
+    text-align: center;
+    transition: background-color 0.2s;
+}
+
+.answer:hover {
+    background-color: #F0F0F0;
+}
+
+/* Result Section */
+#result {
+    display: none;
+    width: 100%;
+    text-align: center;
+    animation: fadeIn 0.5s ease;
+}
+
+#houseName {
+    font-size: 3rem;
+    font-weight: 700;
+    margin: 24px 0 16px 0;
+    color: #000;
+}
+
+#houseDesc {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #333;
+    margin-bottom: 40px;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* Footer (ooopenlab style) */
+.footer {
+    width: 100%;
+    text-align: center;
+    font-size: 0.8rem;
+    color: #92918F;
+    padding: 40px 0 20px 0;
+    margin-top: auto;
+}
+
+@media(max-width:480px) {
+    .answer {
+        width: 100%; /* 1 column on very small screens */
+    }
+}
